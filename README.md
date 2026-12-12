@@ -7,7 +7,8 @@ Published by [Lucky Ember Games](https://luckyembergames.com/). The same figures
 - [Texas Hold'em starting hand odds: all 169 hands ranked](https://luckyembergames.com/guides/texas-holdem-starting-hand-odds/)
 - [Poker odds chart: Texas Hold'em probabilities in one place](https://luckyembergames.com/guides/poker-odds-chart/)
 - [Poker odds calculator](https://luckyembergames.com/tools/poker-odds-calculator/) and [pot odds calculator](https://luckyembergames.com/tools/pot-odds-calculator/)
-- 中文：[德州扑克起手牌胜率](https://luckyembergames.com/zh/starting-hand-win-rates/) · [德州扑克概率表](https://luckyembergames.com/zh/poker-probability-table/)
+- [Texas Hold'em hand rankings: poker hands ranked, with a printable chart](https://luckyembergames.com/guides/texas-holdem-hand-rankings/)
+- 中文：[德州扑克起手牌胜率](https://luckyembergames.com/zh/starting-hand-win-rates/) · [德州扑克概率表](https://luckyembergames.com/zh/poker-probability-table/) · [德州扑克牌型大小](https://luckyembergames.com/zh/texas-holdem-hand-rankings/) · [德州扑克（德扑）入门大全](https://luckyembergames.com/zh/texas-holdem/) · [在线德州扑克：免费网页版](https://luckyembergames.com/zh/online-texas-holdem/) · [幸运德州：免费德州扑克游戏](https://luckyembergames.com/zh/lucky-poker/)（练习用，筹码没有现金价值，18 岁以上）
 
 ## Files
 
