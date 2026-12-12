@@ -1,0 +1,13 @@
+you_hold,the_flop_gives_you,probability_pct
+A pocket pair,A set or better,11.8
+A pocket pair,Exactly a set,10.8
+A pocket pair,A full house,0.98
+A pocket pair,Four of a kind,0.24
+Two unpaired cards,At least one pair,32.4
+Two unpaired cards,"Two pair, using both cards",2.0
+Two unpaired cards,Trips,1.35
+Two suited cards,A flush,0.84
+Two suited cards,A flush draw,10.9
+Connectors such as J-10,A straight,1.3
+Connectors such as J-10,A straight draw with 8 outs,9.7
+Connectors such as J-10,A gutshot (4 outs),16.8

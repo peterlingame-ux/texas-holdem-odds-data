@@ -1,0 +1,21 @@
+outs,typical_draw,flop_to_turn_pct,turn_to_river_pct,flop_to_river_pct
+1,,2.1,2.2,4.3
+2,Pocket pair to a set,4.3,4.3,8.4
+3,One pair to trips,6.4,6.5,12.5
+4,Gutshot straight draw,8.5,8.7,16.5
+5,One pair to two pair or trips,10.6,10.9,20.4
+6,Two overcards to a pair,12.8,13.0,24.1
+7,,14.9,15.2,27.8
+8,Open-ended straight draw,17.0,17.4,31.5
+9,Flush draw,19.1,19.6,35.0
+10,,21.3,21.7,38.4
+11,,23.4,23.9,41.7
+12,Flush draw + gutshot,25.5,26.1,45.0
+13,,27.7,28.3,48.1
+14,,29.8,30.4,51.2
+15,Flush draw + open-ended straight draw,31.9,32.6,54.1
+16,,34.0,34.8,57.0
+17,,36.2,37.0,59.8
+18,,38.3,39.1,62.4
+19,,40.4,41.3,65.0
+20,,42.6,43.5,67.5

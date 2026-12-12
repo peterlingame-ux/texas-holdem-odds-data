@@ -1,0 +1,7 @@
+matchup,example,win_ratio
+Bigger pair against smaller pair,A-A against K-K,82 to 18
+Pair against two overcards,8-8 against A-K,56 to 44
+Pair against two suited overcards,Q-Q against A-K suited,54 to 46
+Pair against one overcard and one undercard,K-K against A-K,70 to 30
+"Same high card, better kicker",A-K against A-Q,74 to 26
+Two overcards against suited connectors,A-K against 7-6 suited,58 to 42

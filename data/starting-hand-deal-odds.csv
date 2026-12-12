@@ -1,0 +1,10 @@
+starting_hand,combinations,probability_pct,about_once_every_hands
+"One named pair, such as A-A",6,0.45,221
+A-A or K-K,12,0.91,111
+Any pocket pair,78,5.9,17
+"A-K, suited or not",16,1.2,83
+A-K suited,4,0.30,332
+"J-J or better, or A-K",40,3.0,33
+At least one ace,198,14.9,6.7
+"Two cards ten or higher, pairs included",190,14.3,7
+Two suited cards,312,23.5,4.3

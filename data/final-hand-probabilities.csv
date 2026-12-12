@@ -1,0 +1,11 @@
+hand,best_five_of_seven_pct,five_cards_dealt_pct
+Royal flush,0.0032,0.000154
+Straight flush,0.028,0.0014
+Four of a kind,0.17,0.024
+Full house,2.60,0.14
+Flush,3.03,0.20
+Straight,4.62,0.39
+Three of a kind,4.83,2.11
+Two pair,23.50,4.75
+One pair,43.82,42.26
+High card,17.41,50.12
